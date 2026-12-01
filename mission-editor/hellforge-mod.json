@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "notocobe.mission-editor",
+  "name": "Mission Editor",
+  "version": "0.1.0",
+  "description": "Press M for menu: refresh missions, edit selected mission content.",
+  "gameplay": true,
+  "code": { "dll": "mission_editor.dll", "sdk": 17 }
+}
